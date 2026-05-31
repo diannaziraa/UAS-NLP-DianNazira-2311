@@ -26,3 +26,9 @@ data/corpus/Audio_NLP/
 
 # VSCode
 .vscode/
+
+# Results & Temp
+app/results/
+gradio_app/results/
+gradio_app/temp/
+temp/

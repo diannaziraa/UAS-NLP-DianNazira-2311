@@ -1,0 +1,17 @@
+fastapi
+uvicorn
+python-multipart
+gradio
+google-generativeai
+python-dotenv
+openai-whisper
+pandas
+numpy
+jiwer
+matplotlib
+tqdm
+langdetect
+soundfile
+librosa
+pydub
+requests

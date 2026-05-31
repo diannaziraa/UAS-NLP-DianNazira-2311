@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual Environment
+env/
+venv/
+.venv/
+
+# Models
+*.pth
+*.pt
+*.ckpt
+
+# FFmpeg
+data/corpus/Audio_NLP/ffmpeg-8.0.1-essentials_build/
+
+# Dataset audio
+data/corpus/Audio_NLP/
+
+# Logs
+*.log
+
+# Environment
+.env
+
+# VSCode
+.vscode/
